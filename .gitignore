@@ -1,0 +1,43 @@
+# Data files (too large for git)
+candidates.jsonl
+candidates.jsonl.gz
+*.jsonl
+
+# Pre-computed artifacts (too large for git — regenerate with precompute.py)
+artifacts/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Environment
+.env
+.venv
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test outputs
+test_*.csv
+debug_*.py
+
+# Streamlit
+.streamlit/
+
+# Keep these
+!sample_candidates.json
+!submission.csv
+!requirements.txt
