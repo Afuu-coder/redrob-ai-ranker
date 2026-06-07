@@ -1,0 +1,74 @@
+# Redrob Hackathon — Submission Metadata
+# ============================================================================
+
+team_name: "YOUR-TEAM-NAME"  # <-- Replace with your team name
+
+primary_contact:
+  name: "YOUR NAME"         # <-- Replace
+  email: "your@email.com"   # <-- Replace
+  phone: "+91-XXXXXXXXXX"   # <-- Replace
+
+team_members:
+  - name: "YOUR NAME"       # <-- Replace
+    email: "your@email.com"
+    role: "ML Engineer / Team Lead"
+
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/YOUR_USERNAME/redrob-ai-ranker"  # <-- Update
+
+sandbox_link: "https://huggingface.co/spaces/YOUR_USERNAME/redrob-ranker"  # <-- Update after deploying
+
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --artifacts ./artifacts --out ./submission.csv"
+
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "Windows Desktop"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.13"
+  os: "Windows 11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: true
+  pre_computation_time_minutes: 15
+
+# ============================================================================
+# AI tools declaration
+# ============================================================================
+ai_tools_used:
+  - "Gemini (Antigravity)"
+
+ai_usage_summary: |
+  Used Gemini Antigravity IDE for architecture design, code generation, and debugging.
+  The AI assisted with implementing the multi-stage ranking pipeline, scoring functions,
+  and Streamlit sandbox. No candidate data was fed to any external LLM during ranking.
+  All ranking logic runs locally with pre-computed embeddings.
+
+# ============================================================================
+# Approach summary
+# ============================================================================
+methodology_summary: |
+  Hybrid semantic-and-structured ranker with behavioral intelligence. Pre-computes
+  sentence-transformer embeddings (all-MiniLM-L6-v2) and TF-IDF vectors for all
+  100K candidates. Ranking pipeline fuses three retrieval signals (profile semantic
+  similarity, skill semantic similarity, TF-IDF keyword match) to shortlist top 2000.
+  Deep scoring across 7 dimensions (skills match, title relevance, experience fit,
+  career quality, semantic retrieval, location, education) with a multiplicative
+  behavioral modifier based on 10 engagement signals (recency, response rate, notice
+  period, GitHub, etc.). Six-signal honeypot detection catches impossible profiles.
+  Reasoning is specific, non-templated, and references actual candidate data.
+  Runtime: ~30 seconds for 100K candidates on CPU.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
