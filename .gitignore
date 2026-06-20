@@ -1,10 +1,13 @@
-# Data files (too large for git)
+# Data files (too large for git -- regenerate from the provided bundle)
 candidates.jsonl
 candidates.jsonl.gz
 *.jsonl
 
-# Pre-computed artifacts (too large for git — regenerate with precompute.py)
+# Pre-computed artifacts (too large for git -- regenerate with precompute.py)
 artifacts/
+
+# Generated evaluation artifacts (regenerate with label_gold.py)
+gold_labels.jsonl
 
 # Python
 __pycache__/
@@ -30,14 +33,18 @@ venv/
 .DS_Store
 Thumbs.db
 
-# Test outputs
+# Test / scratch outputs
 test_*.csv
-debug_*.py
+*_test.csv
+diag_*.py
+
+# Note: audit_submission.py is a keeper tool, NOT scratch -- the pattern
+# above (diag_*.py) covers throwaway diagnostics; the audit tool ships.
 
 # Streamlit
 .streamlit/
 
-# Keep these
+# Keep these (force-include despite patterns above)
 !sample_candidates.json
 !submission.csv
 !requirements.txt
