@@ -1,0 +1,7 @@
+# HuggingFace Spaces requirements (sandbox bundle).
+# Intentionally lightweight: this sandbox runs the BM25-fallback ranking path
+# on a small uploaded sample, so the heavy embedding stack is not required.
+streamlit>=1.30.0,<2.0.0
+numpy>=1.24.0,<3.0.0
+scipy>=1.10.0,<2.0.0
+scikit-learn>=1.2.0,<2.0.0
