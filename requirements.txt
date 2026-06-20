@@ -1,8 +1,9 @@
-# Core dependencies
-numpy>=1.24.0
-scipy>=1.10.0
-scikit-learn>=1.2.0
-sentence-transformers>=2.2.0
+# Core dependencies for the ranking pipeline (pinned for reproducibility).
+# Stage 3 reproduces your code in their sandbox -- pinning avoids drift.
+numpy>=1.24.0,<3.0.0
+scipy>=1.10.0,<2.0.0
+scikit-learn>=1.2.0,<2.0.0
+sentence-transformers>=2.2.0,<6.0.0
 
-# Sandbox (optional — for Streamlit app)
-streamlit>=1.30.0
+# Sandbox (optional -- for the Streamlit interactive app)
+streamlit>=1.30.0,<2.0.0
