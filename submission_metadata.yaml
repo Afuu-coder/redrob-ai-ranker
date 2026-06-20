@@ -21,10 +21,10 @@ team_members:
 # ----------------------------------------------------------------------------
 # Code and reproducibility
 # ----------------------------------------------------------------------------
-github_repo: "[https://github.com/YOUR_USERNAME/redrob-ai-ranker]"   # <-- Replace
+github_repo: "https://github.com/Afuu-coder/redrob-ai-ranker"
 # Must be reachable. Private OK if you grant organizer access at Stage 3.
 
-sandbox_link: "[https://huggingface.co/spaces/YOUR_USERNAME/redrob-ranker]"  # <-- Replace
+sandbox_link: "https://huggingface.co/spaces/Afuu-coder/redrob-ai-ranker"
 # Hosted demo (HuggingFace Spaces / Streamlit Cloud / Replit / Colab / Docker).
 # Must accept a <=100 candidate sample and produce a ranked CSV in <=5 min.
 

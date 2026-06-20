@@ -290,6 +290,8 @@ python evaluate.py --submission ./submission.csv --gold ./gold_labels.jsonl --ba
 ```bash
 streamlit run app.py
 ```
+Live sandbox: https://huggingface.co/spaces/Afuu-coder/redrob-ai-ranker
+
 - 📂 Upload any candidate JSON/JSONL sample
 - 🏆 Real-time ranking with weight sliders
 - 🔎 Candidate deep-dive with scoring breakdown
