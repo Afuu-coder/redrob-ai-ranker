@@ -5,6 +5,8 @@
 > *Senior AI Engineer (Founding Team)* JD — going beyond keywords to understand
 > **semantic fit, behavioral availability, and the JD's explicit disqualifiers.**
 
+🔗 **Quick links:** [GitHub repo](https://github.com/Afuu-coder/redrob-ai-ranker) · [Live sandbox](https://afuu-coder-redrob-ai-ranker.hf.space) · [HuggingFace Space](https://huggingface.co/spaces/Afuu-coder/redrob-ai-ranker)
+
 ---
 
 ## 📋 Submission Checklist
@@ -290,7 +292,8 @@ python evaluate.py --submission ./submission.csv --gold ./gold_labels.jsonl --ba
 ```bash
 streamlit run app.py
 ```
-Live sandbox: https://huggingface.co/spaces/Afuu-coder/redrob-ai-ranker
+Live sandbox: **https://afuu-coder-redrob-ai-ranker.hf.space**
+HuggingFace Space: https://huggingface.co/spaces/Afuu-coder/redrob-ai-ranker
 
 - 📂 Upload any candidate JSON/JSONL sample
 - 🏆 Real-time ranking with weight sliders
