@@ -33,6 +33,10 @@ venv/
 .DS_Store
 Thumbs.db
 
+# macOS resource forks (from zipped bundles)
+__MACOSX/
+._*
+
 # Test / scratch outputs
 test_*.csv
 *_test.csv
