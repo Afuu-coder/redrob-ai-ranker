@@ -753,6 +753,12 @@ def compute_behavioral_modifier(candidate):
     return max(0.0, min(1.0, raw))
 
 
+# Backward-compatible alias. The function computes an additive nudge, but the
+# sandbox app.py (and earlier code) refer to it as "..._multiplier". Keep both
+# names so neither the import path nor call sites break.
+compute_behavioral_multiplier = compute_behavioral_modifier
+
+
 # ============================================================
 # STAGE 5: Reasoning Generation
 # ============================================================
